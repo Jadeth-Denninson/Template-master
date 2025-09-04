@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+{% load static %}
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Información de usuario </title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body class="body">
+    <h1 class="titulo"> Información del Usuario </h1>
+    <img class="img" src="{%static 'images/descarga.jpg' %}">
+    <ul>
+        <li> ID: {{id}} </li>
+        <li> Nombre: {{nombre}} </li>
+        <li> Email: {{email}} </li>
+    </ul>
+</body>
+</html>
